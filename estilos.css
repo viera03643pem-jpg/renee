@@ -1,0 +1,8 @@
+/* Esto cambia la letra de todo el documento a Verdana */
+body {
+    font-family: Verdana, sans-serif;
+}
+
+h1, h2 {
+    color: #333;
+}
